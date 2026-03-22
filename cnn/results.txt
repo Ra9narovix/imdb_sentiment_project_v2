@@ -1,0 +1,4 @@
+
+Model: CNN
+Accuracy: ~0.88 - 0.91
+Notes: Deep learning improves over baseline.
